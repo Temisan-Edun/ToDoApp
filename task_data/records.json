@@ -1,0 +1,28 @@
+{
+    "tasks": [
+        {
+            "id": "001",
+            "title": "buy mum a phone",
+            "description": "get mum a brand new phone. check the details on it",
+            "date_created": "2026-12-09",
+            "due_date": "2026-12-12",
+            "status": "completed"
+        },
+        {
+            "id": "002",
+            "title": "laptop purchase",
+            "description": "buy a laptop for you",
+            "date_created": "2026-12-09",
+            "due_date": "2026-11-12",
+            "status": "completed"
+        },
+        {
+            "id": "003",
+            "title": "Cook Food",
+            "description": "sugar should be added to the food",
+            "date_created": "2026-12-10",
+            "due_date": "23/24/232",
+            "status": "draft"
+        }
+    ]
+}
