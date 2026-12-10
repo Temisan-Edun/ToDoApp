@@ -107,15 +107,10 @@ def delete_task(id):
 
          save_file(datas)
 
+def search_task(title):
+   datas = load_file()
+   for data in datas.tasks:
+      if data.title == title:
+         return data.title
 
-"""
-
-
-5. Mark a task as completed.
-6. Update an existing task.
-7. Delete a task.
-8. Search for a task.
-9. Save tasks to a JSON file.
-10. Load existing tasks when the application starts.
-
-"""
+   return 'task not found!! '
